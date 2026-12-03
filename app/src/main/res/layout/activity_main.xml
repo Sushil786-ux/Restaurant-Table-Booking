@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Restaurant Table Booking"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:gravity="center"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Customer Details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:layout_marginTop="15dp" />
+
+        <EditText
+            android:id="@+id/customerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Customer Name"
+            android:inputType="textPersonName"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/mobileNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mobile Number"
+            android:inputType="phone"
+            android:maxLength="15"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/guestCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Number of Guests"
+            android:inputType="number"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reservation Details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:layout_marginTop="18dp" />
+
+        <EditText
+            android:id="@+id/bookingDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Booking Date (YYYY-MM-DD)"
+            android:inputType="date"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/bookingTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Booking Time (HH:mm, 24-hour)"
+            android:inputType="time"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/tableNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Table Number (e.g. 1)"
+            android:inputType="number"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/bookingDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Duration in Minutes (e.g. 90)"
+            android:inputType="number"
+            android:text="90"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/bookTableBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BOOK TABLE"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reservation Summary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:layout_marginTop="25dp"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/totalBookings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Bookings: 0"
+            android:textSize="16sp"
+            android:textColor="#475569"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/bookingList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No reservations available."
+            android:textSize="15sp"
+            android:textColor="#334155"
+            android:background="#FFFFFF"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>
